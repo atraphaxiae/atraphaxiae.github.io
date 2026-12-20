@@ -25,7 +25,7 @@ trash from the day they were released. Every single enemy took an eternity to ki
 the fact that I pretty much always ascended my world level at that time, even when I knew for a fact
 that my team couldn't handle anything. I don't understand anyone that says that any team works for
 the overworld, that enemies will die just from being sneezed at. This is literally only true if you
-actually **HAD** the characters to build an actual team.
+actually **had** the characters to build an actual team.
 
 My second point of annoyance is the Archon Quest. Not the story though; I thought that the story
 itself was pretty decent, but a bit boring at times. My problem was the Shogun fights in her Plane
